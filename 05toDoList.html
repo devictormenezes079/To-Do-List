@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List Profissional</title>
+    <link rel="stylesheet" href="05toDoList.css" />
+  </head>
+  <body>
+    <main id="container">
+      <h1>Minha Lista de Tarefas</h1>
+      
+      <div class="input-group">
+        <input 
+          type="text" 
+          id="taskInput" 
+          placeholder="O que precisa ser feito?" 
+          autocomplete="off"
+        />
+        <button onclick="addTask()" id="addBtn">Adicionar</button>
+      </div>
+
+      <ul id="taskList" aria-live="polite"></ul>
+      
+      </main>
+    <script src="05toDoList.js"></script>
+  </body>
+</html>
